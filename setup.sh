@@ -92,8 +92,12 @@ if [ "$MAGIC" != "7f454c46" ]; then
     exit 1
 fi
 
-# 8. ให้สิทธิ์รัน + สร้างคำสั่งลัด $PREFIX/bin/hotdog (รองรับทั้ง Terminal และ Direct CLI RUN_COMMAND)
+# 8. ให้สิทธิ์รัน + ล้าง cache runtime เก่า + สร้างคำสั่งลัด $PREFIX/bin/hotdog (รองรับทั้ง Terminal, Root Android 10+ และ Direct CLI)
 chmod 755 "$BIN_PATH"
+rm -rf "${TMPDIR:-$PREFIX/tmp}/hotdog_rt_v2" "$PREFIX/tmp/hotdog_rt_v2" 2>/dev/null || true
+if command -v su >/dev/null 2>&1 && su -c "id" >/dev/null 2>&1; then
+    su -c "rm -rf /data/local/tmp/hotdog_tmp/hotdog_rt_v2 /data/data/com.termux/files/usr/tmp/hotdog_rt_v2" >/dev/null 2>&1 || true
+fi
 
 cat > "$SHORTCUT_PATH" << 'EOF'
 #!/data/data/com.termux/files/usr/bin/bash
@@ -102,7 +106,20 @@ export HOME="/data/data/com.termux/files/home"
 export PATH="$PREFIX/bin:$PATH"
 export LD_LIBRARY_PATH="$PREFIX/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
 export TMPDIR="${TMPDIR:-$PREFIX/tmp}"
+if [ -f "$PREFIX/etc/tls/cert.pem" ]; then
+  export SSL_CERT_FILE="$PREFIX/etc/tls/cert.pem"
+  export REQUESTS_CA_BUNDLE="$PREFIX/etc/tls/cert.pem"
+fi
 mkdir -p "$TMPDIR" 2>/dev/null || true
+if [ "$(id -u)" != "0" ] && command -v su >/dev/null 2>&1 && su -c "id" >/dev/null 2>&1; then
+  Q_ARGS=""
+  _sq="'"
+  for _a in "$@"; do
+    _esc="${_a//"$_sq"/"$_sq\\$_sq$_sq"}"
+    Q_ARGS="$Q_ARGS '$_esc'"
+  done
+  exec su -c "mkdir -p /data/local/tmp/hotdog_tmp 2>/dev/null; export PREFIX='$PREFIX' HOME='$HOME' PATH='$PREFIX/bin:/system/bin:/system/xbin' TMPDIR='/data/local/tmp/hotdog_tmp' TERM='${TERM:-xterm-256color}'; if [ -f '$PREFIX/etc/tls/cert.pem' ]; then export SSL_CERT_FILE='$PREFIX/etc/tls/cert.pem' REQUESTS_CA_BUNDLE='$PREFIX/etc/tls/cert.pem'; fi; cd '$HOME/hotdog' && exec '$HOME/hotdog/main'$Q_ARGS"
+fi
 cd "$HOME/hotdog" && exec "$HOME/hotdog/main" "$@"
 EOF
 chmod 755 "$SHORTCUT_PATH"
@@ -134,5 +151,4 @@ if [ "$NO_RUN" = "1" ]; then
 fi
 
 sleep 1
-cd "$INSTALL_DIR"
-exec "$BIN_PATH"
+exec "$SHORTCUT_PATH"
