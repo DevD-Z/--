@@ -1,8 +1,8 @@
 {
-  "version": "2.1.0",
-  "version_code": 3,
-  "main_sha256": "41b21ed4fa293af12d4b0143bce6e09a61828c104d2331ed095499866401f357",
-  "apk_sha256": "e7e47039aff3d46d95a6757daa29b3958e4a743f42a7b958482120eda3b14df0",
-  "changelog": "แก้ปัญหา Rejoin เด้งบ่อย (<1 นาที) + Conservative defaults + rejoin_diag.log + ปุ่มอัปเดตจาก GitHub",
-  "updated_at": "2026-12-09T04:04:04+07:00"
+  "version": "2.1.1",
+  "version_code": 4,
+  "main_sha256": "b79daa315eb98f7bb35399956aaec2eafa5bc0f37c01fe9073b199331803c06a",
+  "apk_sha256": "4dc0ba87fe4d56c7b8b6d98534ae48823cb6bf20b3959d51465a24a49ca88314",
+  "changelog": "แก้ hb_dc:ErrorPrompt ลวงตอนไม่มีป๊อปอัป (เช็ก Visible + ErrorCode>=256) + แยกไฟล์ Delta Autoexecute (_hotdog_lockfps/_hotdog_lowgfx/_hotdog_hb) ลบไฟล์เก่าก่อน เปิด=เพิ่ม ปิด=ลบ",
+  "updated_at": "2026-12-09T05:09:15+07:00"
 }
