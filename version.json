@@ -1,8 +1,8 @@
 {
-  "version": "2.1.2",
-  "version_code": 5,
-  "main_sha256": "8aaedc2ca32db7922b2454b0ab08accc2040150c8b77548aa4b5937566ad2d79",
-  "apk_sha256": "534178687e558f58777dcbbb9b21c775d5b8e290bbea4e8bf798b03ce578da7c",
-  "changelog": "ปรับจัดจอเป็นหน้าต่างขนาดเล็กเรียงแถวบนซ้าย→ขวา เต็มแถวขึ้นแถว 2 เว้น 8px + แก้อัปเดตไม่สำเร็จ cacert.pem + แก้ Android 10 linker64 ใน setup.sh",
-  "updated_at": "2026-12-09T05:50:27+07:00"
+  "version": "2.1.3",
+  "version_code": 6,
+  "main_sha256": "06a732e1f7a2c1e6bc2c4d4ed058983ca1cadf6d8c90095b53d7ea1ff41179bc",
+  "apk_sha256": "fff184b73e66e0f0ff71fc8ef81b3e4937cbc1c112a7456df5a1de21d5c6182b",
+  "changelog": "แก้จัดจอติดตั้งแต่รอบแรกไม่ต้องปิดเปิดใหม่ (รอ force-stop ปิดสนิท + ลบ .bak + รีเซ็ต maximized + ซ่อมพิกัดก่อนเข้าแมพ + รองรับ Android Freeform fallback)",
+  "updated_at": "2026-12-09T06:46:14+07:00"
 }
