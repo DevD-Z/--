@@ -103,7 +103,7 @@ export PATH="$PREFIX/bin:$PATH"
 export LD_LIBRARY_PATH="$PREFIX/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
 export TMPDIR="${TMPDIR:-$PREFIX/tmp}"
 mkdir -p "$TMPDIR" 2>/dev/null || true
-cd "$HOME/hotdog" && exec ./main "$@"
+cd "$HOME/hotdog" && exec "$HOME/hotdog/main" "$@"
 EOF
 chmod 755 "$SHORTCUT_PATH"
 
@@ -135,4 +135,4 @@ fi
 
 sleep 1
 cd "$INSTALL_DIR"
-exec ./main
+exec "$BIN_PATH"
