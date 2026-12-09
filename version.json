@@ -1,10 +1,10 @@
 {
-  "version": "2.1.7",
-  "version_code": 10,
-  "main_sha256": "7b14de9efdbeb23e9703b711ada373c45200821b7b8f4da93c9079547ca39641",
-  "main_size": 25255672,
-  "apk_sha256": "0ba5855d8026d359e8eb6e12abddd30a6035e76c52480703fc790acb8c43c584",
+  "version": "2.1.8",
+  "version_code": 11,
+  "main_sha256": "25c4b0216ac26b65e8a69583b53cca6592835b27dd2552abd9adb2b5d9b15d7c",
+  "main_size": 32393288,
+  "apk_sha256": "d810c83b67059ab9b9e6927af30739d3af0ee765f7dd640cb047c38e144649da",
   "apk_size": 414794,
-  "updated_at": "2026-12-09T19:08:43Z",
-  "changelog": "v2.1.7: ปรับปรุงระบบล็อกอินคุกกี้หลายจอให้แยกฐานข้อมูลทำงานต่อจอ ตรวจยืนยัน Cookies/appStorage ปลายทาง ล้าง WAL/SHM และปิด SQLite cursor ให้สมบูรณ์ พร้อมคงเลขบรรทัดเดิมเมื่อเลือกเฉพาะบางจอ และปรับปรุงการเตรียมพิกัด App Cloner Floating App ตั้งแต่การเปิดครั้งแรก"
+  "updated_at": "2026-12-09T21:08:06Z",
+  "changelog": "v2.1.8: ยกระดับระบบโคลน APK โหมด MANIFEST ให้เทียบเท่า App Cloner ทั้งการตั้งค่าฝังในตัว (cloneSettings.json/strings.properties), การสร้างไอคอนและแบดจ์เลขโคลนด้วย Pillow (รวมไลบรารีร่วมในไบนารีพร้อมใช้งานทันที), การรักษาเอกลักษณ์และลายเซ็นต้นฉบับเมื่อโคลนซ้ำ, การแพตช์ resources.arsc และเซ็นลายเซ็น v1/v2/v3 พร้อมจัดแนวไฟล์อย่างสมบูรณ์"
 }
