@@ -1,8 +1,10 @@
 {
-  "version": "2.1.3",
-  "version_code": 6,
-  "main_sha256": "06a732e1f7a2c1e6bc2c4d4ed058983ca1cadf6d8c90095b53d7ea1ff41179bc",
-  "apk_sha256": "fff184b73e66e0f0ff71fc8ef81b3e4937cbc1c112a7456df5a1de21d5c6182b",
-  "changelog": "แก้จัดจอติดตั้งแต่รอบแรกไม่ต้องปิดเปิดใหม่ (รอ force-stop ปิดสนิท + ลบ .bak + รีเซ็ต maximized + ซ่อมพิกัดก่อนเข้าแมพ + รองรับ Android Freeform fallback)",
-  "updated_at": "2026-12-09T06:46:14+07:00"
+  "version": "2.1.4",
+  "version_code": 7,
+  "main_sha256": "adfe569383ca279ec08e7a75a8133f5ad76d150bef3c47576861248c28924436",
+  "main_size": 25287752,
+  "apk_sha256": "cfffcdb4a43835c0bb6f608f7a1346a3709edaf25a80c2ef5534285577e8fabb",
+  "apk_size": 414794,
+  "updated_at": "2026-12-09T00:09:43Z",
+  "changelog": "v2.1.4: เพิ่มตัวเลือกโหมดขนาดหน้าต่างจัดจอ (tile_size_mode) เลือกได้ทั้ง 'ขนาดเล็กเรียงแถวบน' (ค่าเริ่มต้น — เต็มแถวขึ้นแถวที่ 2 เว้น 8 px) และ 'ตารางเต็มจอแบบเดิม' ในหน้าตั้งค่า APK และเมนู TUI"
 }
