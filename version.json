@@ -1,10 +1,10 @@
 {
-  "version": "2.1.6",
-  "version_code": 9,
-  "main_sha256": "7f0edde32d9501ca8061637a70fe42ae857626ed7a2d8965893ce0da5217c849",
-  "main_size": 25229704,
-  "apk_sha256": "9681f57876e9409cd8bf57157cea9e4adc3c1ea46ba4cf0ce85b6ae790a40a1c",
+  "version": "2.1.7",
+  "version_code": 10,
+  "main_sha256": "7b14de9efdbeb23e9703b711ada373c45200821b7b8f4da93c9079547ca39641",
+  "main_size": 25255672,
+  "apk_sha256": "0ba5855d8026d359e8eb6e12abddd30a6035e76c52480703fc790acb8c43c584",
   "apk_size": 414794,
-  "updated_at": "2026-12-09T16:35:57Z",
-  "changelog": "v2.1.6: จัดจอผ่าน App Cloner Floating App แบบตารางเต็มพื้นที่ เอาโหมดจอเล็กออก เตรียมพิกัดใน preferences ก่อนเปิดครั้งแรก ใช้ตารางเดียวกันทุกจอทั้ง Launch Packages และ Rejoin โดยไม่ปิดเปิดซ้ำตอน splash ยกเลิก Android Freeform และการเปลี่ยน Developer Options พร้อมเพิ่มเทสต์เปิดครั้งแรกและการจัดจอหลายแพ็กเกจ"
+  "updated_at": "2026-12-09T19:08:43Z",
+  "changelog": "v2.1.7: ปรับปรุงระบบล็อกอินคุกกี้หลายจอให้แยกฐานข้อมูลทำงานต่อจอ ตรวจยืนยัน Cookies/appStorage ปลายทาง ล้าง WAL/SHM และปิด SQLite cursor ให้สมบูรณ์ พร้อมคงเลขบรรทัดเดิมเมื่อเลือกเฉพาะบางจอ และปรับปรุงการเตรียมพิกัด App Cloner Floating App ตั้งแต่การเปิดครั้งแรก"
 }
