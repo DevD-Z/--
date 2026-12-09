@@ -1,10 +1,10 @@
 {
-  "version": "2.1.5",
-  "version_code": 8,
-  "main_sha256": "e20ceda7eb0c425cf46bb0e8bcb97ac4ca1c7f15c9ee9a20f184a10b04739681",
-  "main_size": 25292904,
-  "apk_sha256": "5f101cd7135495d040c9e5028e0403a7afa4d7d923299016c2cdb8cbc29331f6",
+  "version": "2.1.6",
+  "version_code": 9,
+  "main_sha256": "7f0edde32d9501ca8061637a70fe42ae857626ed7a2d8965893ce0da5217c849",
+  "main_size": 25229704,
+  "apk_sha256": "9681f57876e9409cd8bf57157cea9e4adc3c1ea46ba4cf0ce85b6ae790a40a1c",
   "apk_size": 414794,
-  "updated_at": "2026-12-09T14:39:10Z",
-  "changelog": "v2.1.5: แก้ Rejoin และ Lua รวม 7 จุด ป้องกันทราฟฟิกเก่าค้างและรีเกมซ้ำหลังเปิดหลายจอ เพิ่มการลองเปิดใหม่แบบเว้นช่วง แก้สถานะ Heartbeat เมื่อเช็ก error ไม่ได้ รองรับผู้เล่นพร้อมช้าและ Delta Workspace ครบทุกตำแหน่ง และให้ Low Graphics ทำงานต่อเมื่อวัตถุบางตัวเกิด error พร้อมเพิ่มเทสต์การกู้คืนและ Lua"
+  "updated_at": "2026-12-09T16:35:57Z",
+  "changelog": "v2.1.6: จัดจอผ่าน App Cloner Floating App แบบตารางเต็มพื้นที่ เอาโหมดจอเล็กออก เตรียมพิกัดใน preferences ก่อนเปิดครั้งแรก ใช้ตารางเดียวกันทุกจอทั้ง Launch Packages และ Rejoin โดยไม่ปิดเปิดซ้ำตอน splash ยกเลิก Android Freeform และการเปลี่ยน Developer Options พร้อมเพิ่มเทสต์เปิดครั้งแรกและการจัดจอหลายแพ็กเกจ"
 }
