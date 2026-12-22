@@ -1,10 +1,10 @@
 {
-  "version": "3.0.2",
-  "version_code": 302,
+  "version": "3.0.3",
+  "version_code": 303,
   "main_sha256": "33af6ff8290e641bc25bad00faaf786be87c79156bbe1e9082710a26432cc717",
   "main_size": 32033608,
-  "apk_sha256": "ba30fa8793cd7b7486e407aeb3e10e500ac5f7015135d1c72004852026eea76e",
+  "apk_sha256": "c89566a78f41c2a66884a4d8a8ac8b7fd47f17c896cd14ba8a037b1317493d10",
   "apk_size": 23133918,
-  "updated_at": "2026-12-22T14:04:54Z",
-  "changelog": "v3.0.2: แก้ไม่ให้ไฟล์ _hotdog_hb.lua หายหลังลบ: เปิด/ปิด Delta Heartbeat หรือเปิดแอปใหม่จะสร้างไฟล์ใหม่ครบทุก Autoexecute root (รวม /storage/emulated/0/Android/data/<pkg>/files/gloop/gloop/external/Autoexecute), native อ่านสัญญาณ hotdog_hb จาก gloop/gloop/external ทั้ง Workspace/hotdog_hb และ hotdog_hb, Lua แจ้ง dc| จากข้อความ GetErrorMessage ได้แม้ตรวจ ErrorPrompt ไม่ได้, และคงการแก้ปุ่ม Rejoin/license grace จาก 3.0.1"
+  "updated_at": "2026-12-22T14:12:28Z",
+  "changelog": "v3.0.3: แก้การเขียน _hotdog_hb.lua ด้วย Root ให้ส่งไบต์ผ่าน stdin เข้า cat โดยตรง ไม่พึ่ง base64 applet ที่อาจไม่มีบนเครื่อง ทำให้การสลับเปิด/ปิด Delta Heartbeat หรือเปิดแอปสร้างไฟล์ใหม่ได้จริง, กระจายไฟล์ลง shared /storage/emulated/0/Delta/Autoexecute แม้ยังไม่มีแพ็กเกจในรายการ, ตรวจไฟล์หลังเขียนด้วย Root และเพิ่ม timeout ของคำสั่ง Root, คงการแก้ gloop/gloop และปุ่ม Rejoin จาก 3.0.2"
 }
