@@ -1,10 +1,10 @@
 {
-  "version": "3.0.1",
-  "version_code": 301,
+  "version": "3.0.2",
+  "version_code": 302,
   "main_sha256": "33af6ff8290e641bc25bad00faaf786be87c79156bbe1e9082710a26432cc717",
   "main_size": 32033608,
-  "apk_sha256": "4bf64702c84334e1be562780d6f72043d9d9b23ee98cb98385f32d42ecc2189b",
+  "apk_sha256": "ba30fa8793cd7b7486e407aeb3e10e500ac5f7015135d1c72004852026eea76e",
   "apk_size": 23133918,
-  "updated_at": "2026-12-22T13:47:49Z",
-  "changelog": "v3.0.1: แก้ปุ่ม Rejoin เด้งกลับเป็นเริ่ม Rejoin หลังรันนานจาก license cache หมดอายุ 15 นาทีแล้วเน็ตสะดุด (คง cache เดิมแบบมี grace/backoff และงานยัง running ระหว่างรอตรวจ license), ตรวจจับ Error 256 จาก log เกมและ heartbeat Lua (dc|) ตลอดเวลา, สร้าง/ตรวจไฟล์ _hotdog_hb.lua ซ้ำทุก 60 วินาทีในทุก Autoexecute root, OCR retry หมดไม่หยุด monitor ทั้งงาน, และ fallback อ่านหน้าต่างเกมเมื่อมีหน้าต่างบัง"
+  "updated_at": "2026-12-22T14:04:54Z",
+  "changelog": "v3.0.2: แก้ไม่ให้ไฟล์ _hotdog_hb.lua หายหลังลบ: เปิด/ปิด Delta Heartbeat หรือเปิดแอปใหม่จะสร้างไฟล์ใหม่ครบทุก Autoexecute root (รวม /storage/emulated/0/Android/data/<pkg>/files/gloop/gloop/external/Autoexecute), native อ่านสัญญาณ hotdog_hb จาก gloop/gloop/external ทั้ง Workspace/hotdog_hb และ hotdog_hb, Lua แจ้ง dc| จากข้อความ GetErrorMessage ได้แม้ตรวจ ErrorPrompt ไม่ได้, และคงการแก้ปุ่ม Rejoin/license grace จาก 3.0.1"
 }
