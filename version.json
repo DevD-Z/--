@@ -1,10 +1,10 @@
 {
-  "version": "3.0.0",
-  "version_code": 300,
+  "version": "3.0.1",
+  "version_code": 301,
   "main_sha256": "33af6ff8290e641bc25bad00faaf786be87c79156bbe1e9082710a26432cc717",
   "main_size": 32033608,
-  "apk_sha256": "43db97022ba174d41700a67cb4977675bc6fb3a56be5cda8ba4f7956190628af",
+  "apk_sha256": "4bf64702c84334e1be562780d6f72043d9d9b23ee98cb98385f32d42ecc2189b",
   "apk_size": 23133918,
-  "updated_at": "2026-12-22T04:38:26Z",
-  "changelog": "v3.0.0: แก้ Error Code 256 แล้วไม่ Rejoin โดยตรวจจับ log เกมและสัญญาณ hotdog_hb (dc|) ตลอดเวลาแม้ปิด auto_log_watch_enabled และแม้ presence ยังเป็น IN_GAME, ปรับ Lua heartbeat ให้ตรงกับ legacy และเพิ่ม root Autoexecute, แก้ปุ่ม Rejoin เด้งกลับเป็นเริ่ม Rejoin เองด้วยสถานะ paused ของงานและ taskStateVersion กัน snapshot เก่าย้อนกลับ"
+  "updated_at": "2026-12-22T13:47:49Z",
+  "changelog": "v3.0.1: แก้ปุ่ม Rejoin เด้งกลับเป็นเริ่ม Rejoin หลังรันนานจาก license cache หมดอายุ 15 นาทีแล้วเน็ตสะดุด (คง cache เดิมแบบมี grace/backoff และงานยัง running ระหว่างรอตรวจ license), ตรวจจับ Error 256 จาก log เกมและ heartbeat Lua (dc|) ตลอดเวลา, สร้าง/ตรวจไฟล์ _hotdog_hb.lua ซ้ำทุก 60 วินาทีในทุก Autoexecute root, OCR retry หมดไม่หยุด monitor ทั้งงาน, และ fallback อ่านหน้าต่างเกมเมื่อมีหน้าต่างบัง"
 }
